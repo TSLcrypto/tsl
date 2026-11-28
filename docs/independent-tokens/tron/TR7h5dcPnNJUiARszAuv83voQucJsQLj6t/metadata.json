@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "recordType": "independent-token-reference",
+  "network": "tron-mainnet",
+  "standard": "TRC20",
+  "address": "TR7h5dcPnNJUiARszAuv83voQucJsQLj6t",
+  "name": "Tetler-USD(UDST)",
+  "symbol": "UDST",
+  "decimals": 6,
+  "totalSupply": {
+    "raw": "1211211211000000",
+    "formatted": "1211211211",
+    "observedDate": "2026-11-28"
+  },
+  "description": "UDST is an independent TRC20 utility token designed for digital gaming and in-game transactions on the TRON blockchain. It is not affiliated with Tether or USDT.",
+  "website": "https://dexsnake.com/",
+  "email": "admin@dexsnake.com",
+  "socials": {
+    "twitter": "https://x.com/Dex_Snake",
+    "telegram": "https://t.me/dexsnake"
+  },
+  "logo": {
+    "file": "logo.png",
+    "source": "https://static.tronscan.org/production/upload/logo/new/TR7h5dcPnNJUiARszAuv83voQucJsQLj6t.png?t=1795551354209",
+    "sha256": "8d1fe46f10b2ad02d12770d65f3a0c20e2c917251088d4678234406f9415b678",
+    "note": "Unmodified copy of the logo returned by TRONSCAN for this address; not evidence of affiliation, verification or wallet support."
+  },
+  "explorer": "https://tronscan.org/token20/TR7h5dcPnNJUiARszAuv83voQucJsQLj6t/transfers",
+  "evidence": {
+    "observedDate": "2026-11-28",
+    "source": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7h5dcPnNJUiARszAuv83voQucJsQLj6t",
+    "issuer": "THPbx9iAd2PmpGdj27n94YKJpYUozRn5YC",
+    "issueTimeUTC": "2026-11-24T19:59:30Z",
+    "explorerContractName": "CreatedByContract",
+    "explorerReputation": "Unknown",
+    "apiReputationLevel": "0"
+  },
+  "scope": "Separate reference record only. Does not replace TSL metadata or add this asset to the production TSL token list. No wallet listing, price, backing or security approval is asserted."
+}
